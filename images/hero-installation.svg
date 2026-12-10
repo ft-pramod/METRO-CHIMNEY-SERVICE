@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17152e"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glowBlue3" cx="30%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber3" cx="78%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="blueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#93c5fd" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg3)"/>
+  <rect width="1200" height="675" fill="url(#blueprint)"/>
+  <rect width="1200" height="675" fill="url(#glowBlue3)"/>
+  <rect width="1200" height="675" fill="url(#glowAmber3)"/>
+
+  <!-- Precision Chimney Technical Schematic Overlay -->
+  <g stroke="#93c5fd" stroke-opacity="0.24" fill="none" stroke-width="2">
+    <!-- Wall-mount slanted auto-clean chimney outline -->
+    <rect x="130" y="90" width="90" height="170"/>
+    <path d="M 100 260 L 250 260 L 280 390 L 70 390 Z"/>
+    <line x1="60" y1="260" x2="290" y2="260" stroke-dasharray="6 6"/>
+    <!-- Alignment Dimension Markers -->
+    <line x1="70" y1="420" x2="280" y2="420"/>
+    <line x1="70" y1="410" x2="70" y2="430"/>
+    <line x1="280" y1="410" x2="280" y2="430"/>
+
+    <!-- Blower Turbine Schematic Right -->
+    <circle cx="1010" cy="340" r="115"/>
+    <circle cx="1010" cy="340" r="78" stroke-dasharray="10 8"/>
+    <circle cx="1010" cy="340" r="24"/>
+    <line x1="1010" y1="225" x2="1010" y2="455"/>
+    <line x1="895" y1="340" x2="1125" y2="340"/>
+  </g>
+</svg>

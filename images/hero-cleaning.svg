@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06282b"/>
+      <stop offset="50%" stop-color="#0f3d47"/>
+      <stop offset="100%" stop-color="#0b1f29"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="65%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="25%" cy="65%" r="40%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="baffleSteel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="40%" stop-color="#94a3b8"/>
+      <stop offset="75%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg2)"/>
+  <rect width="1200" height="675" fill="url(#glowTeal)"/>
+  <rect width="1200" height="675" fill="url(#glowGreen)"/>
+
+  <!-- Clean Stainless Steel Baffle Filter Panel (Right Accent) -->
+  <g transform="translate(760, 125) rotate(-6)" opacity="0.28">
+    <rect x="0" y="0" width="320" height="390" rx="14" fill="none" stroke="url(#baffleSteel)" stroke-width="8"/>
+    <rect x="24" y="24" width="32" height="342" rx="6" fill="url(#baffleSteel)"/>
+    <rect x="76" y="24" width="32" height="342" rx="6" fill="url(#baffleSteel)"/>
+    <rect x="128" y="24" width="32" height="342" rx="6" fill="url(#baffleSteel)"/>
+    <rect x="180" y="24" width="32" height="342" rx="6" fill="url(#baffleSteel)"/>
+    <rect x="232" y="24" width="32" height="342" rx="6" fill="url(#baffleSteel)"/>
+    <rect x="274" y="24" width="22" height="342" rx="6" fill="url(#baffleSteel)"/>
+  </g>
+
+  <!-- Clean Air Wave Ribbons -->
+  <g fill="none" stroke="#5eead4" stroke-opacity="0.25" stroke-width="3">
+    <path d="M -20 480 Q 250 380, 520 450 T 1220 390"/>
+    <path d="M -20 525 Q 280 430, 560 495 T 1220 440"/>
+    <path d="M -20 570 Q 300 485, 600 540 T 1220 495"/>
+  </g>
+
+  <!-- Sparkle Stars -->
+  <g fill="#ffffff" opacity="0.55">
+    <path d="M 220 150 L 226 168 L 244 174 L 226 180 L 220 198 L 214 180 L 196 174 L 214 168 Z"/>
+    <path d="M 960 170 L 965 184 L 979 189 L 965 194 L 960 208 L 955 194 L 941 189 L 955 184 Z"/>
+    <path d="M 330 410 L 334 420 L 344 424 L 334 428 L 330 438 L 326 428 L 316 424 L 326 420 Z"/>
+    <circle cx="880" cy="490" r="4"/>
+    <circle cx="180" cy="310" r="3"/>
+    <circle cx="1060" cy="310" r="5"/>
+  </g>
+</svg>

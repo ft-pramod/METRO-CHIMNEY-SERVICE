@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="cbg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#042f2e"/>
+    </linearGradient>
+    <linearGradient id="steelBar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#cbg2)"/>
+  <circle cx="490" cy="290" r="140" fill="#2dd4bf" opacity="0.16"/>
+  <!-- Stainless Baffle Filter Frame -->
+  <rect x="165" y="65" width="270" height="230" rx="12" fill="#0f172a" fill-opacity="0.35" stroke="url(#steelBar)" stroke-width="6"/>
+  <rect x="190" y="88" width="24" height="184" rx="4" fill="url(#steelBar)"/>
+  <rect x="232" y="88" width="24" height="184" rx="4" fill="url(#steelBar)"/>
+  <rect x="274" y="88" width="24" height="184" rx="4" fill="url(#steelBar)"/>
+  <rect x="316" y="88" width="24" height="184" rx="4" fill="url(#steelBar)"/>
+  <rect x="358" y="88" width="24" height="184" rx="4" fill="url(#steelBar)"/>
+  <rect x="396" y="88" width="16" height="184" rx="4" fill="url(#steelBar)"/>
+  <!-- Sparkles -->
+  <g fill="#fef08a">
+    <path d="M 465 85 L 470 100 L 485 105 L 470 110 L 465 125 L 460 110 L 445 105 L 460 100 Z"/>
+    <path d="M 135 235 L 139 246 L 150 250 L 139 254 L 135 265 L 131 254 L 120 250 L 131 246 Z"/>
+  </g>
+</svg>
